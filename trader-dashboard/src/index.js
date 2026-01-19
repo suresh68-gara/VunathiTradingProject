@@ -21,5 +21,21 @@ reportWebVitals();
 
 
 
+// how to run this code  for frontend
+// 1. cd Tradingproject
+// 2.cd trader-dashboard
+// 3. npm start
+
+// for backend run
+// 1.cd Tradingproject
+// cd trader-backend
+// node index.js    
+// note : backend is not running bz of access token is expired.
+
+
+
+
+
+
 
 
