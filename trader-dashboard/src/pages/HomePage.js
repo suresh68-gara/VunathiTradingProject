@@ -230,38 +230,6 @@ export default function HomePage({ wallet, accessTokenTimestamp }) {
         </div>
       </section>
 
-      {/* Testimonials Section
-      <section className="testimonials-section">
-        <div className="section-header">
-          <h2 className="section-title">
-            What Our <span className="gradient-text">Traders</span> Say
-          </h2>
-          <p className="section-subtitle">
-            Hear from traders who have transformed their strategies with our platform
-          </p>
-        </div>
-
-        <div className="testimonials-grid">
-          {testimonials.map((testimonial, index) => (
-            <div key={index} className="testimonial-card">
-              <div className="card-background" />
-              <div className="card-content">
-                <div className="rating-stars">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} size={20} className="text-yellow-400 fill-current" />
-                  ))}
-                </div>
-                <p className="testimonial-quote">"{testimonial.quote}"</p>
-                <div className="testimonial-author">
-                  <span className="author-name">{testimonial.name}</span>
-                  <span className="author-role">{testimonial.role}</span>
-                </div>
-              </div>
-              <div className="card-hover-effect" />
-            </div>
-          ))}
-        </div>
-      </section> */}
 
       <style jsx>{`
         .homepage-container {
@@ -1038,6 +1006,12 @@ export default function HomePage({ wallet, accessTokenTimestamp }) {
   );
 }
 
+
+
+
+
+
+//  add the Swiping card animation 
 
 
 
